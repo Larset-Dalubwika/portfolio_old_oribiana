@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- preconnect stuff -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- Noto Serif -->
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- Bebas Neue -->
+        <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+        <!-- Inter -->
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <title>My Profile - Calixto S. Oribiana  III</title>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+        <meta name="description" content="Calixto S. Oribiana III – 18‑year‑old developer, artist, worldbuilder, and Philippine linguistics & ethnology enthusiast from Guinobatan, Albay.">
+
+        <meta name="author" content="Calixto S. Oribiana III">
+
+        <style>
+            :root {
+                --bg: black;
+                --text: white;
+                --textmuted: #aaaaaa;
+                --accent: white;
+                --border: rgba(255, 255, 255, 0.15);
+                --spacing: 2rem;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                font-family: 'Noto Serif', serif;
+                margin: 40px;
+                background: var(--bg);
+                color: var(--text);
+                line-height: 1.6;
+                padding: var(--spacing);
+                max-width: 1000px;
+                margin: 0 auto;
+                /*-webkit-font-smoothing: antialiased;*/
+            }
+
+            h1, h2, h3, .nav-brand {
+                font-family: 'Bebas Neue', sans-serif;
+                font-weight: normal;
+                font-size: 2.5rem;
+                letter-spacing: 0.5px;
+                margin-bottom: 1px;
+            }
+
+            h3 {
+                font-family: 'Inter', sans-serif;
+                font-size: 2rem;
+                margin-top: 0rem;
+                margin-bottom: 1rem;
+                color: var(--text);
+                font-weight: bold;
+            }
+
+            h4 {
+                font-family: 'Inter', sans-serif;
+                font-size: 1.5rem;
+                margin-top: 0rem;
+                margin-bottom: 0.5rem;
+                color: var(--text);
+                font-weight: bold;
+            }
+
+            header {
+                font-family: 'Bebas Neue', sans-serif;
+                font-size: 4rem;
+                letter-spacing: 0.5px;
+                /* border-bottom: 2px solid var(--border); */
+                padding-bottom: 0rem;
+                margin-bottom: 0rem;
+            }
+
+            .nav-brand{
+                font-size: clamp(3rem, 10vw, 5rem);
+                line-height: 0.9;
+                margin-bottom: 1rem;
+                display: block;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1.5rem;
+                font-family: 'Inter', sans-serif;
+                font-size: 1rem;
+                font-weight: bold;
+                margin-bottom: 1rem;
+            }
+
+            nav a {
+                color: var(--textmuted);
+                text-decoration: none;
+                margin-right: 15px;
+                padding: 0.5rem 0.75rem;
+                transition: color 0.3s ease, transform 0.3s ease;
+            }
+
+            nav a:hover {
+                color: var(--text);
+                /* text-decoration: underline; */
+                transform: translateY(-5px);
+            }
+
+            main {
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            @media (min-width: 800px) {
+                main {
+                    grid-template-columns: 1.5fr 1fr;
+                    align-items: start;
+                }
+
+                .profile-section {
+                    grid-column: 1 / -1;
+                }
+            }
+
+            section {
+                border-top: 1px solid var(--border);
+                padding-top: 1.5rem;
+            }
+
+            figure {
+                margin: 2rem 0;
+            }
+
+            figcaption {
+                text-align: center;
+                font-style: italic;
+                color: var(--textmuted);
+            }
+
+            /* COMPONENTS */
+
+            .profile-section {
+                /* grid-column: 1 / -1; */
+                width: 100%;
+                /* max-width: none; */
+                /* max-width: 70ch; */
+            }
+
+            .profile-content {
+                font-size: 1.25rem;
+                max-width: none;
+            }
+
+            .list {
+                list-style: none;
+                font-family: 'Inter', sans-serif;
+                font-size: 1rem;
+            }
+
+            .list li {
+                padding: 0.5rem 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+                /* display: flex;*/
+                align-items: flex-start;
+                gap: 0.75rem; 
+            }
+
+            .list li::before {
+                content: "— ";
+                color: var(--textmuted);
+            }
+
+            .list strong {
+                color: white;
+                display: inline-block;
+            }
+
+            img {
+                width: 100%;
+                height: auto;
+                background-color: black;
+                /* border: 1px solid var(--border); */
+                image-rendering: pixelated;
+            }
+            
+            figcaption {
+                margin-top: 0.75rem;
+                font-size: 0.8rem;
+                font-style: italic;
+                text-align: center;
+                color: var(--textmuted);
+            }
+
+            footer {
+                margin-top: 5rem;
+                padding-top: 2rem;
+                border-top: 2px solid var(--border);
+                font-family: 'Inter', sans-serif;
+                font-size: 0.8rem;
+                color: var(--textmuted)
+            }
+
+            footer a {
+                color: var(--text);
+                text-decoration: none;
+                border-bottom: 1px solid var(--text-muted);
+                transition: color 0.3s ease;
+            }
+
+            footer a:hover {
+                background: var(--text);
+                color: var(--bg);
+            }
+
+            footer div {
+                margin-top: 1rem;
+                line-height: 2;
+            }
+
+            .meta-info {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-top: 2rem;
+                font-size: 0.75rem;
+                text-transform: uppercase;
+                /* letter-spacing: 0.1rem; */
+            }
+
+            details {
+                margin-top: 3rem;
+                padding: 1rem;
+                border: 1px solid var(--border);
+                font-family: 'Inter', sans-serif;
+            }
+
+            summary {
+                cursor: pointer;
+                font-weight: bold;
+                padding: 0.5rem;
+                text-transform: uppercase;
+                transition: color 0.3s ease, background 0.2s ease, transform 0.3s ease;
+            }
+
+            summary:hover {
+                /* background: var(--text); */
+                color: var(--bg);
+                transform: translateY(-5px);
+            }
+
+            details p {
+                padding: 1rem;
+                /* border-top: 1px solid var(--border); */
+                /* margin-top: 0.5rem; */
+            }
+
+            p strong {
+                font-family: 'Inter', sans-serif;
+            }
+
+            dl.twocolumn {
+                display: grid;
+                grid-template-columns: 200px 1fr;
+                column-gap: 1rem;
+                row-gap: 0.5rem;
+                align-items: start;
+            }
+
+            dl.twocolumn strong {
+                color: white;
+                display: inline-block;
+                font-weight: bold;
+            }
+
+            dl.twocolumn dt {
+                font-family: 'Inter', sans-serif;
+                grid-column: 1;
+                margin: 0;
+                font-weight: bold;
+                color: var(--text);
+                padding: 0.5rem 0;
+                /* border-bottom: 1px solid rgba(255, 255, 255, 0.05); */
+                align-items: flex-start;
+                gap: 0.75rem;
+            }
+
+            dl.twocolumn dd {
+                grid-column: 2; 
+                margin: 0;
+                color: var(--text);
+                /* color: var(--textmuted); */
+                padding: 0.5rem 0;
+                /* border-bottom: 1px solid rgba(255, 255, 255, 0.05); */
+                align-items: flex-start;
+                gap: 0.75rem;
+            }
+
+            
+
+            /* dl.twocolumn dt.listheader,
+            dl.twocolumn dd.listheader {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            } */
+
+            @media (max-width: 600px) {
+                dl.twocolumn { grid-template-columns: 1fr; }
+                dl.twocolumn dt,
+                dl.twocolumn dd { grid-column: 1; }
+                dl.twocolumn dt { margin-top: 1rem; }
+            }
+
+            .listheader {
+                font-family: 'Inter', sans-serif;
+                font-size: 1.25rem;
+                font-weight: bold;
+                color: var(--text);
+                padding-top: 1.5rem;
+                padding-bottom: 1rem;
+            }
+
+            .card {
+                background: rgba(0, 0, 0, 0.1);
+                border: 1px solid var(--border);
+                border-radius: 12px;
+                padding: 1.5rem;
+                margin-bottom: 1.5rem;
+                transition: transform 0.3 ease, box-shadow 0.3 ease;
+            }
+
+            /* .card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            } */
+
+            .btn {
+                display: inline-block;
+                font-family: 'Inter', sans-serif;
+                font-weight: bold;
+                padding: 0.75rem 1.5rem;
+                border-radius: 40px;
+                background: transparent;
+                border: 1px solid var(--text);
+                color: var(--text);
+                text-decoration: none;
+                transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+                cursor: pointer;
+            }
+
+            .btn:hover {
+                background: var(--text);
+                color: var(--bg);
+                transform: translateY(-5px);
+            }
+
+            .nav-link {
+                font-family: 'Inter', sans-serif;
+                font-weight: bold;
+                color: var(--textmuted);
+                text-decoration: none;
+                padding: 0.5rem 0.75rem;
+                transition: color 0.3s ease, transform 0.3s ease;
+            }
+
+            .nav-link:hover {
+                color: var(--text);
+                transform: translateY(-5px);
+            }
+
+            .btn-square {
+                width: 50px;
+                height: 50px;
+                padding: 0;
+                border-radius: 10px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 2rem;
+                font-weight: bold;
+                cursor: pointer;
+                background: transparent;
+                border: 1px solid var(--text);
+                color: var(--text);
+                transition: all 0.3 ease;
+            }
+
+            .btn-square:hover {
+                background: var(--text);
+                color: var(--bg);
+                transform: translateY(-5px);
+            }
+
+            .btn-square[aria-expanded="true"] {
+                content: "⮝";
+            }
+
+            .btn-square[aria-expanded="false"] {
+                content: "⮟";
+            }
+
+            .project-card {
+                background: rgba(0, 0, 0, 0.1);
+                border: 1px solid var(--border);
+                border-radius: 12px;
+                padding: 1.5rem;
+                margin-bottom: 2rem;
+                transition: transform 0.3 ease;
+            }
+
+            /* .project-card:hover {
+                transform: translateY(-4px);
+            } */
+
+            .project-card summary,
+            .section-details summary {
+                list-style: none;
+                cursor: pointer;
+            }
+
+            .project-card summary::-webkit-details-marker,
+            .section-details summary::-webkit-details-marker {
+                display: none;
+            }
+
+            .card-summary {
+                display: block;
+                cursor: pointer;
+            }
+
+            .card-details {
+                margin-top: 1.5rem;
+                padding-top: 1rem;
+                border-top: 1px solid var(--border);
+            }
+
+            .section-details {
+                margin-bottom: 0.75rem;
+                border-radius: 8px;
+                background:rgba(0, 0, 0, 0.2);
+            }
+
+            .section-details summary {
+                padding: 0.5rem;
+                border-radius: 8px;
+                transition: background 0.3 ease;
+            }
+
+            /* .section-details summary:hover {
+                background: rgba(255, 255, 255, 0.05)
+            } */
+
+            .card-summary:hover {
+                background: transparent !important;
+                color: inherit !important;
+            }
+
+            .section-details summary h4 {
+                margin: 0;
+                display: inline-block;
+                font-size: 1.5rem;
+                font-weight: bold;
+                color: var(--text);
+            }
+
+            /* .section-details summary::before {
+                content: "⮟";
+                display: inline-block;
+                width: 1.5rem;
+                font-weight: bold;
+                color: var(--text);
+            }
+
+            .section-details[open] summary::before {
+                content: "⮝";
+            } */
+
+            /* .section-content {
+                padding: 0.5rem 1rem 1rem 2rem;
+                border-left: 2px solid var(--border);
+                margin-left: 1rem;
+            } */
+
+            details.card summary {
+                font-weight: bold;
+                padding: 0.5rem;
+                text-transform: uppercase;
+                transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+            }
+
+            /* DUDE COME ON */
+
+            details.card summary:hover {
+                background: var(--text);
+                color: var(--bg) !important;
+                transform: translateY(-3px);
+            }
+
+            /* .card summary:hover {
+                color: var(--bg)!important;
+            } */
+
+            /* HOW THE FK IS THIS STILL NOT WORKING */
+
+            .card > summary:hover {
+                /* background:rgb(24, 24, 24)!important; THIS AINTWORKIN TOO WTF*/
+                color: var(--bg)!important;
+            } /* I give up */
+
+            /* summary h4:hover {
+                color: var(--bg)!important;
+            } OKAY HOLD ON WE'RE GETTING SOMEWHERE*/
+
+            /* summary:hover {
+                summary h4 {
+                    color: var(--bg)!important;
+                }
+            } NOOOOOOOOO */
+
+            .section-details summary:hover h4 {
+                color: var(--bg) !important;
+            } /* YESSSSSS FINALLY */
+
+            /* img {
+                max-height: 40vh;
+                width: auto;
+                align-content: center;
+            } */
+
+            .card-summary img {
+                max-height: 50vh;
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                width: auto;
+                max-width: 100%;
+            }
+
+            .link {
+                background: var(--bg);
+                color: var(--text);
+                transition: background 0.1s ease, color 0.3s ease, transform 0.3s ease;
+            }
+
+            .link:hover {
+                background: var(--text);
+                color: var(--bg) !important;
+                transform: translateY(-5px);
+            }
+
+            .form-card {
+                background: rgba(0, 0, 0, 0.5);
+                border: 1px solid var(--border);
+                border-radius: 20px;
+                /* padding: 2rem; */
+                transition: transform 0.2s ease, border-color 0.2s;
+            }
+
+            .form-card:hover {
+                transform: translateY(-3px);
+                border-color: rgba(255, 255, 255, 0.25);
+            }
+
+            .form-group {
+                margin-bottom: 1.5rem;
+            }
+
+            label {
+                display: block;
+                font-family: 'Inter', sans-serif;
+                font-weight: bold;
+                margin-bottom: 0.5rem;
+                color: var(--text);
+            }
+
+            input, textarea {
+                width: 100%;
+                padding: 0.75rem 1rem;
+                background: rgba(0, 0, 0, 0.6);
+                border: 1px solid var(--border);
+                border-radius: 12px;
+                font-family: 'Inter', sans-serif;
+                font-size: 1rem;
+                color: var(--text);
+                transition: border-color 0.2s, box-shadow 0.2s;
+            }
+
+            input:focus, textarea:focus {
+                outline: none;
+                border-color: #5077c0;
+                box-shadow: 0 0 0 2px rgba(80, 110, 192, 0.3);
+            }
+
+            .btn-submit {
+                display: inline-block;
+                font-family: 'Inter', sans-serif;
+                font-weight: bold;
+                padding: 0.75rem 1.8rem;
+                border-radius: 40px;
+                background: transparent;
+                border: 1px solid var(--text);
+                color: var(--text);
+                font-size: 1rem;
+                cursor: pointer;
+                transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+            }
+
+            .btn-submit:hover {
+                background: var(--text);
+                color: var(--bg);
+                transform: translateY(-3px);
+            }
+
+            .form-note {
+                margin-top: 1rem;
+                font-size: 0.75rem;
+                color: var(--textmuted);
+                text-align: center;
+                font-family: 'Inter', sans-serif;
+            }
+
+            .form-card summary {
+                list-style: none;
+                border-radius: 10px;
+            }
+
+            .form-card summary:hover {
+                background: var(--text);
+                color: var(--bg);
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            Calixto S. Oribiana III
+            <nav aria-label="Main Navigation" role="navigation">
+                <a href="#hero" class="nav-link" aria-current="page">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <br>
+                <a href="#main-content" class="skip-link">Skip to main content</a>
+            </nav>
+            
+        </header>
+
+        <main>
+            <section class="profile-section" id="hero">
+                <h2>Profile</h2>
+                <article class="profile-content">
+                    <p>
+                        I am 18 years old and living in Guinobatan, Albay as of writing this webpage. My main hobby is studying Philippine 
+                        Linguistics and Ethnology. I am a creative person who can code, draw, make games, map, and design stuff! I may be a quiet 
+                        person but I swear that I am totally approachable! :D
+                    </p>
+                </article>
+            </section>
+
+            <aside>
+                <figure>
+                    <img src="./images/larset_dalubwika.jpg" alt="старомодный зайчик" width="300">
+                    <figcaption>My fursona</figcaption>
+                </figure>
+            </aside>
+            <!--figure element example, put bunny heer-->
+            
+
+            <section id="skills">
+                <aside>
+                    <h2>Skills</h2>
+                    <ul class="list">
+                        <li>Can code in <strong>Java</strong></li>
+                        <li>Can make databases in <strong>MySQL</strong> and <strong>PostgreSQL</strong></li>
+                        <li>Can make webpages in <strong>HTML</strong> and design them in <strong>CSS</strong></li>
+                        <li>Can make maps in <strong>QGIS</strong></li>
+                        <li>Knows how to use <strong>Cog</strong> and <strong>PRAAT</strong></li>
+                        <li>Can make videos with <strong>DaVinci Resolve</strong></li>
+                        <li>(Can make videos with <strong>CapCut</strong> too but I very much prefer DaVinci Resolve)</li>
+                        <li>Can make graphics in <strong>Figma</strong></li>
+                        <li>(Can make graphics in <strong>Canva</strong> too but I very much prefer Figma)</li>
+                        <li>Knows how to make digital art in <strong>ibisPaint</strong>, <strong>GIMP</strong>, and <strong>Krita</strong></li>
+                        <li>Has some gamedev experience with <strong>Unity</strong> and <strong>GameMaker Studio</strong></li>
+                        <li>Can make 3D models in <strong>Blender</strong> and <strong>Blockbench</strong></li>
+                        <li>Fluent in <strong>English</strong>, <strong>Tagálog</strong>, <strong>East Mirayá Bíkol</strong>, and <strong>Russian</strong></li>
+                        <li>Specialises in <strong>Philippine Linguistics and Ethnology</strong></li>
+                        <li>Can make <strong>Infographics</strong> and <strong>Graphic Design</strong></li>
+                        <li>Can make <strong>Digital Art</strong> and <strong>Illustrations</strong></li>
+                    </ul>
+                </aside>
+            </section>
+        </main>
+
+        <section id="about">
+            <h2 id="main-content">About me</h2>
+            <p>
+                Hi, I’m an 19‑year‑old developer, artist, worldbuilder, and language enthusiast from Guinobatan, Albay in the Philippines. 
+                I spend way too much time turning impossible ideas into actual projects. Most of what I do revolves around creating things from 
+                scratch; worlds, systems, languages, art styles, mechanics, stories, and sometimes entire fictional civilizations that become far 
+                more detailed than they probably need to be.
+            </p>
+            <br>
+            <p>
+                One of my biggest projects (which is postponed for now) is the worldbuilding of a massive open-world sandbox game set in a 
+                chaotic furry world that is shaped by war, philosophy, survival, culture, and personal freedom. The game has no fixed path or 
+                "chosen one" narrative. Instead, it focuses on living inside a believable world where every single individual matters, every 
+                single decision and action has consequences, and every character exists as more than just an NPC but as fellow people living 
+                their own lives with their own goals, struggles, and personalities.
+            </p>
+            <br>
+            <p>
+                I’m deeply interested in realism in systems design, especially when it comes to psychology, language, society, emotion, mortality, 
+                and environmental interaction. I love building systems that feel alive rather than scripted. I want to create worlds that feel 
+                like they could exist in real life, with all the depth, complexity, and nuance that comes with that.
+            </p>
+            <br>
+            <p>
+                I’m also fascinated by the intersection of philosophy, psychology, and sociology. I spend a lot of time thinking about how 
+                individuals and societies function, how people find meaning and purpose in life, how culture shapes identity, and how different 
+                philosophical ideas can be explored through storytelling and worldbuilding. I’m especially interested in existentialism, absurdism, 
+                nihilism, postmodernism, and how they can be used to create narratives that challenge traditional storytelling conventions and 
+                explore deeper themes about the human condition.
+            </p>
+            <br>
+            <p>
+                I'm heavily interested in linguistics, especially Philippine languages and Austronesian linguistics. I spend a lot of time 
+                studying their grammar, phonology, glossing systems, and dialect variation. I've worked on linguistic maps, comparative word 
+                spreadsheets, and documentation projects for lesser-documented languages. One of my long-term goals is to help preserve and 
+                organise linguistic knowledge that often gets ignored or overlooked online. I speak English, Tagálog, East Mirayá Bíkol / Bíkol 
+                Miraya Oryental, and Russian fluently.
+            </p>
+            <br>
+            <p>
+                I am interested in Philippine Ethnology too. There's just so much diversity, rich cultures, and even tribes that are not 
+                formally documented and catalogued. By just looking at the languages alone, there are 50+ possible languages that are overlooked 
+                by everyone. And I estimate that there are more than a hundred ethnicities that are unrecognised. 
+            </p>
+            <br>
+            <p>
+                Alongside that, I create conlangs and translation systems for my fictional universe. I’m currently developing systems like 
+                Unigloss and Nexilex, which are designed to function almost like universal intermediary languages for translation and 
+                structured meaning representation. I enjoy treating language almost like engineering: designing systems that are precise, 
+                scalable, expressive, and internally consistent while still remaining usable by actual people. I’ve also built a Philippine 
+                Lexical Database (PhLexDB), a normalised PostgreSQL database with Flask backend, designed to store lemmas, glosses, affixes, 
+                example sentences, cognate sets, and edit histories. It’s meant to serve researchers, lexicographers, and language advocates.
+            </p>
+            <br>
+            <p>
+                At the core of everything I make is one thing: I love complexity. Not complexity for the sake of confusion, but complexity 
+                that creates depth, meaning, emergence, and realism. Whether it’s a fictional culture, a linguistic structure, a gameplay 
+                mechanic, or a visual design choice, I like exploring how small systems connect together to form something bigger and more alive.
+            </p>
+            <br>
+            <p>
+                This site is basically a collection of my projects, experiments, research, ideas, and creative work. 
+                Some things here are polished, some are unfinished, and some are probably absurdly ambitious; but all of them are genuine 
+                reflections of the things I love and passionate about.
+            </p>
+            <br>
+            <p>
+                Thanks for visiting.
+            </p>
+            <br>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <details class="card project-card" data-category="linguistics" data-id="phlexdb">
+                <summary class="card-summary">
+                    <img src="./images/PHLEXDBlogo.png" alt="PHLEXDB Logo">
+                    <h3>Philippine Lexical Database</h3>
+                </summary>
+
+                <!-- <button class="btn btn-square" aria-expanded="false" aria-label="Toggle Details">></button> -->
+
+                <section class="project-details card-details">
+                    <details class="section-details">
+                        <summary><h4>OVERVIEW</h4></summary>
+                        <section class="section-content">
+                            <p>
+                                The <strong>Philippine Lexical Database (PhLexDB)</strong> is designed to serve a wide range of users and purposes in linguistics, education, and cultural heritage. Linguistic researchers can analyse morphological patterns (e.g., the Austronesian focus system, affixation, reduplication), trace cognate distributions across language subgroups, and study semantic shifts using the hierarchical category tree. Lexicographers and dictionary compilers can use the database as a structured source for bilingual or monolingual dictionaries, exporting accurate glosses, pronunciation (IPA), and authentic example sentences. Language educators and curriculum developers may extract word lists, affix paradigms, and illustrative examples for teaching materials, from elementary mother‑tongue instruction to advanced university courses on Philippine linguistics. Heritage language advocates and community members can document and preserve words, phrases, and oral traditions from under‑described or endangered languages, creating a lasting digital archive. Also, computational linguists can leverage the normalised schema and JSONB history to train models for morphological analysis or machine translation, using PhilLex as a gold‑standard lexical resource.</p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>PURPOSE</h4></summary>
+                        <section class="section-content">
+                            <p>The <strong>Philippine Lexical Database</strong> aims to:</p>
+                            <ul class="list">
+                                <li>Provide a <strong>normalized, searchable database</strong> of Philippine lemmas, glosses, 
+                                    affixes, and example sentences.</li>
+                                <li><strong>Support etymological research</strong> by linking etymons, cognate sets, and borrowing paths.</li>
+                                <li>Facilitate the study of Austronesian alignment (trigger system), affixation, and morphological processes.</li>
+                                <li><strong>Preserve endangered or under‑documented languages and dialects</strong> through systematic entry.</li>
+                                <li>Become a <strong>central hub</strong> for Philippine linguistic research and documentation.</li>
+                                <li><strong>Become a go-to resource</strong> for researchers and language enthusiasts.</li>
+                                <li><strong>Enable collaborative contribution</strong> with role‑based user accounts (editors, admins) 
+                                    and full edit history tracking.</li>
+                            </ul>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>CORE FEATURES</h4></summary>
+                        <section class="section-content">
+                            <ul class="list">
+                        <li><strong>Lemma management</strong> – store word forms with IPA, notes, and links to languages, dialects, glosses, and etymons.</li>
+                        <li><strong>Search and filtering</strong> – allow users to search for lemmas and filter results based on various criteria.</li>
+                        <li><strong>Normalized glosses</strong> – each meaning is associated with a part of speech (POS) and can belong to multiple semantic categories via a many‑to‑many junction table.</li>
+                        <li><strong>Affix handling</strong> – separate tables for affix types, original source affixes, and finalised affixes, including support for infixes, circumfixes, etc.</li>
+                        <li><strong>Cognate sets</strong> – group related lemmas across languages, auto‑generate set names based on the most frequent lemma, and track member confidence.</li>
+                        <li><strong>Example sentences</strong> – store textual examples with translations, morpheme‑level segmentation, and placeholder support for missing entries.</li>
+                        <li><strong>User system</strong> – authentication, registration, role‑based permissions (admin/editor), and automatic tracking of lemmas created and total edits.</li>
+                        <li><strong>Edit history</strong> – JSONB logging of all changes, with triggers to update user statistics.</li>
+                        <li><strong>Full‑text and trigram search</strong> – fast searching of lemmas and glosses using PostgreSQL’s pg_trgm and GIN indexes.</li>
+                    </ul>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>DATABASE HIGHLIGHTS</h4></summary>
+                        <section class="section-content">
+                            <p>The schema follows normalised design principles to avoid redundancy and ensure data integrity:</p>
+                    <dl class="twocolumn">
+                        <dt class="listheader"><strong>FEATURE</strong></dt>
+                        <dd class="listheader"><strong>IMPLEMENTATION</strong></dd>
+
+                        <dt>Language Groups and Axes</dt>
+                        <dd>Entries from both tables supports abbreviations and parent-child group relationships.</dd>
+
+                        <dt>Users</dt>
+                        <dd>Table for storing user information, including authentication details and role-based permissions.</dd>
+
+                        <dt>Languages</dt>
+                        <dd>Table for storing language information; ISO codes, abbreviations, alternative names, anglonyms, endonyms, exonyms, locations, and descriptions. Protolanguages are stored within this table too and includes an attribute for protolanguage recognition and a representation group id.</dd>
+
+                        <dt>Dialect Groups</dt>
+                        <dd>Table for storing dialect information, including relationships to languages and other dialects.</dd>
+
+                        <dt>Dialects</dt>
+                        <dd>Table for storing specific dialect details; which dialect group and language it belongs in, its abbreviation, its names, etc.</dd>
+
+                        <dt>Register Groups</dt>
+                        <dd>Table for storing register information, including relationships to languages and other registers.</dd>
+
+                        <dt>Registers</dt>
+                        <dd>Table for storing specific register details; which register group and language it belongs in, which context it is used in, its abbreviation, its names, etc.</dd>
+
+                        <dt>Sources</dt>
+                        <dd>Table for storing source information, including URLs, citations, and metadata.</dd>
+
+                        <dt>Gloss Categories</dt>
+                        <dd>Table for storing gloss category information, relationships between glosses and other categories, etc.</dd>
+
+                        <dt>Part of Speech</dt>
+                        <dd>Table for storing information about parts of speech, including their names, descriptions, and relationships to other linguistic elements.</dd>
+
+                        <dt>Glosses</dt>
+                        <dd>Table for storing gloss information, including translations, definitions, and relationships to other linguistic elements.</dd>
+
+                        <dt>Original Entries</dt>
+                        <dd>Lexical entries as they are originally described in a source, also includes the source.</dd>
+
+                        <dt>Finalised Entries</dt>
+                        <dd>Completed lexical entries that have been reviewed and approved.</dd>
+
+                        <dt>Cognate Sets</dt>
+                        <dd>A table for cognate sets and which morphemes they contain.</dd>
+
+                        <dt>Orthographies</dt>
+                        <dd>A table for storing alternative orthographies that can be used and modified</dd>
+
+                        <dt>Edit Histories</dt>
+                        <dd>A table for storing the history of edits made to various entries and records.</dd>
+
+                        <dt>Examples</dt>
+                        <dd>A table for storing example sentences and their translations, which morphemes they use, etc.</dd>
+                    </dl>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>TECH STACK</h4></summary>
+                        <section class="section-content">
+                            <p>The project is built using the following technologies:</p>
+                    <ul class="list">
+                        <li><strong>Database:</strong> PostgreSQL 16+ with extensions pg_trgm and JSONB support</li>
+                        <li><strong>Backend:</strong> Flask (Python) with Flask‑Login, WTForms, and psycopg2</li>
+                        <li><strong>Frontend:</strong> HTML templates (Jinja2), select2 for enhanced dropdowns, vanilla JavaScript for live search</li>
+                        <li><strong>Authentication:</strong> bcrypt password hashing, session management</li>
+                    </ul>
+                        </section>
+                    </details>
+                </section>
+            </details>
+
+            <details class="card project-card" data-category="community" data-id="plee">
+                <summary class="card-summary">
+                    <img src="./images/PLEElogo.png" alt="PLEE Logo">
+                    <h3>Philippine Linguistics and Ethnology Enthusiasts (PLEE) [Community]</h3>
+                </summary>
+
+                <section class="project-details card-details">
+                    <details class="section-details">
+                        <summary><h4>OVERVIEW</h4></summary>
+                        <section class="section-content">
+                            <p>
+                                The <strong>Philippine Linguistics and Ethnology Enthusiasts (PLEE)</strong> is a grassroots online community I founded for people passionate about Philippine languages, dialects, ethnolinguistic groups, and cultural heritage. It’s a space for researchers, students, heritage advocates, and hobbyists to share resources, ask questions, collaborate on documentation, and learn from each other.
+                            </p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>GOALS & OBJECTIVES</h4></summary>
+                        <section class="section-content">
+                            <ul class="list">
+                                <li><strong>Democratise linguistic knowledge</strong> by making Philippine language data accessible and understandable to non‑academics.</li>
+                                <li><strong>Document endangered languages</strong> by collaborating on word lists, grammar sketches, and audio recordings for under‑described languages.</li>
+                                <li><strong>Build a shared lexical database</strong> by crowd‑sourcing corrections and additions to PhLexDB.</li>
+                                <li><strong>Promote awareness</strong> of the rich linguistic and cultural diversity of the Philippines.</li>
+                                <li><strong>Foster a supportive community</strong> for language enthusiasts to connect, share, and learn together.</li>
+                                <li><strong>Create learning materials</strong> by developing free primers, glossing guides, IPA cheat sheets, and orthographies for Philippine languages.</li>
+                            </ul>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>ACTIVITIES AND RESOURCES</h4></summary>
+                        <section class="section-content">
+                            <ul class="list">
+                                <li><strong>PLEE Lexicon Project</strong> – volunteer to add 50 words from your local language to PhLexDB.</li>
+                                <li><strong>Dialect Mapping Initiative</strong> – use QGIS to map isoglosses and lexical variation across regions.</li>
+                                <li><strong>Language Documentation Workshops</strong> – participate in hands-on sessions to learn documentation techniques.</li>
+                                <li><strong>Cultural Heritage Research</strong> – contribute to studies on the intersection of language and culture.</li>
+                                <li><strong>Online Discussion Forums</strong> – engage in conversations with fellow linguists and enthusiasts.</li>
+                                <li><strong>Resource Sharing</strong> – access and contribute to a repository of educational materials.</li>
+                                <li><strong>Collaborative Projects</strong> – join teams working on joint research initiatives.</li>
+                                <li><strong>Resource library</strong> – shared drive with PDFs, recordings, field notes, and open‑access references.</li>
+                            </ul>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>HOW TO JOIN</h4></summary>
+                        <section class="section-content">
+                            <p>The community is currently hosted on <strong>Discord</strong>. Though we have plans expanding to other platforms like Reddit and Facebook.</p>
+                            <p><strong>Discord invite link: </strong><a href="https://discord.gg/SmxH9UNF" target="_blank" style="color: var(--text);" class="link">https://discord.gg/SmxH9UNF</a></p>
+                            <p>No experience required; just bring respect and curiosity!</p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>UPCOMING GOALS</h4></summary>
+                        <section class="section-content">
+                            <ul class="list">
+                                <li>Launch a public website with interactive language maps.</li>
+                                <li>Publish a beginner’s guide to Philippine linguistics (PDF, free).</li>
+                                <li>Organise a virtual “Language Documentation Sprint” for endangered Bikol varieties.</li>
+                                <li>Create a searchable index of Philippine language grammars and dictionaries.</li>
+                            </ul>
+                        </section>
+                    </details>
+                </section>
+            </details>
+
+            <details class="card project-card" data-category="game worldbuilding" data-id="testamentum">
+                <summary class="card-summary">
+                    <img src="./images/TestamentumUniversalisLogo.png" alt="Testamentum Universalis Logo">
+                    <h3>Testamentum Universalis</h3>
+                </summary>
+
+                <section class="project-details card-details">
+                    <details class="section-details">
+                        <summary><h4>DESCRIPTION</h4></summary>
+                        <section class="section-content">
+                            <p><strong>Testamentum Universalis</strong> asks: “What if hundreds of anthropomorphic mammalian races inhabited Earth instead of humans?” The result is a world fractured by endless war, tribalism, and ideological collapse. There is no chosen one, no fixed path; only survival, legacy, and the choices you make. The goal is yours to define: conquer, explore, build, or simply endure.</p>
+                            <p>The planet's geography mirrors Earth’s (continents, climate), but the races, cultures, and histories are entirely new. Most races are hostile, trust is scarce, and peace is almost impossible — yet not entirely out of reach.</p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>RACES AND PHYSIOLOGY</h4></summary>
+                        <section class="section-content">
+                            <p>Thousands of anthropomorphic races — each derived from real mammals, but with no humans to domesticate them. No “dogfolk” or unrealistic traits: felinefolk can’t purr, lip structures affect phonetics, and each race has unique anatomy that influences language, culture, and survival.</p>
+                            <p>The world includes extinct races (thousands more that didn’t survive). Racial templates define height, weight, fur density, lifespan, metabolic rate, bone density, temperature regulation, and unique abilities or drawbacks. The <strong>Ibytholeporids</strong> (arctic leporids) are one detailed example: tall, white‑furred, pacifist, highly educated, but vulnerable to heat and manipulation.</p>
+                        </section>
+                    </details>
+                    
+                    <details class="section-details">
+                        <summary><h4>SIMULATION SYSTEMS</h4></summary>
+                        <section class="section-content">
+                            <p>Every character (player and NPC) has deep physiological and psychological attributes:</p>
+                            <ul class="list">
+                                <li><strong>Body composition</strong> – Muscle %, fat % (essential vs. adipose), bone density, water content. These affect strength, endurance, agility, temperature regulation, and BMR (Basal Metabolic Rate). Realistic formulas like <code>BMR = MC × ((0.7×Mp + 0.2×Fp + 0.1×BD)^0.75 × W)</code>.</li>
+                                <li><strong>Metabolism & starvation</strong> – glycogen depletion → lipolysis → catabolism (muscle wasting). Fat reserves provide survival time.</li>
+                                <li><strong>Health & injuries</strong> – organ health, blood volume, clotting, fractures (bone density dependent).</li>
+                                <li><strong>Mental & emotional</strong> – memory (episodic, semantic, emotional), mental disorders, trauma, dreams that affect personality, consciousness, attention, and sleep.</li>
+                                <li><strong>Philosophical attributes</strong> – worldview, spiritual beliefs, moral conflicts, life goals that evolve over time and influence death truths.</li>
+                            </ul>
+                            <p>Also, NPCs remember you, form grudges or gratitude, and can change the world through their own emergent behaviour.</p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>TRANSLATION ENGINE (Unigloss & Nexilex)</h4></summary>
+                        <section class="section-content">
+                            <p>To handle hundreds of procedurally generated languages, the game uses a lossless universal glossing system called <strong>Unigloss</strong>. Dialogue is encoded in <strong>Nexilex</strong> (an intermediate representation), then transformed through target language grammar rules, glossed in Unigloss, and finally reflexified with the target language’s lexicon.</p>
+                            <p>Unigloss rules:</p>
+                            <ul class="list">
+                                <li>Every word maps to exactly one gloss unit.</li>
+                                <li>Proper names replaced by character IDs for language‑neutrality.</li>
+                                <li>Lexical items in lowercase; grammatical features (tense, case, person, etc.) in uppercase abbreviations, joined by periods or dashes.</li>
+                                <li>Punctuation treated as separate tokens surrounded by spaces.</li>
+                                <li>Example: <code>all human being be‑PRS.PASS born free and equal MNR dignity and right . 3PL be‑PRS.PASS endow‑PRS.PASS COM reason and conscience and should act DAT RECP MNR spirit GEN brotherhood .</code></li>
+                            </ul>
+                            <p>The system can also render Unigloss in a stylised logographic script, but the underlying plain‑text format remains parseable by tools.</p>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>FEATURE HIGHLIGHTS</h4></summary>
+                        <section class="section-content">
+                            <ul class="list">
+                                <li><strong>Memory System</strong> – NPCs and player remember events, betrayals, gifts, and people. A saved child may grow up to become a leader – or just a farmer who honors you.</li>
+                                <li><strong>Language & Culture Barriers</strong> – Each race speaks its own procedural language. Learn by listening; misunderstanding gestures can spark conflict.</li>
+                                <li><strong>Emotional Decay & Healing</strong> – Mental health affects perception (desaturation, music changes). Nature, friendship, and safety restore clarity.</li>
+                                <li><strong>Legacy System</strong> – Your deeds become legends, statues, or folklore. Future lives may be helped or hindered by the myths you left behind.</li>
+                                <li><strong>Civilisation Evolution</strong> – Factions evolve technology, beliefs, laws, and borders over decades. You can live through or spark a cultural revolution.</li>
+                                <li><strong>Playable Dreams</strong> – Sleep triggers surreal sequences where you talk to past figures, glimpse alternate lives, receive clues, or influence subconscious traits.</li>
+                                <li><strong>Hidden Truths</strong> – Ancient ruins hold forgotten secrets: god‑like beings, dead races, or the reason the world is broken. Discoveries may make you a prophet – or a madman.</li>
+                            </ul>
+                        </section>
+                    </details>
+
+                    <details class="section-details">
+                        <summary><h4>CURRENT STATUS</h4></summary>
+                        <section class="section-content">
+                            <p>Testamentum Universalis is in deep design phase. Core systems (body composition math, Unigloss specification, racial templates) are drafted. The worldbuilding document includes dozens of races, a complete death‑truth system, and emergent gameplay mechanics. Programming has not yet begun – the focus remains on solidifying the simulation foundations and narrative philosophy.</p>
+                            <p>Future steps: prototype the character simulation (BMR, muscle/fat dynamics), implement Unigloss parser, and build a minimal world with a few races to test emergence.</p>
+                        </section>
+                    </details>
+                </section>
+            </details>
+        </section>
+
+        <details class="card">
+            <summary>Frequently Asked Questions</summary>
+            <p><strong>Q: Are you a furry?</strong><br>A: Yes! Though, I'd say that I'm a black sheep in the community. Unlike most male furries, I'm not gay, I'm not effeminate, I am a straight dude, period.</p>
+            <p><strong>Q: How tall are you?</strong><br>A: 6'2</p>
+            <p><strong>Q: Do you have any pets?</strong><br>A: No, I don't have any pets</p>
+            <p><strong>Q: Do you have any siblings?</strong><br>A: Yes, I have a younger sister</p>
+            <p><strong>Q: What are your hobbies?</strong><br>A: I have many hobbies! My main hobbies are reading linguistic literature, reading books, making digital art, and making infographics. I also enjoy cooking.</p>
+        </details>
+
+        <button class="btn" aria-label="Go to Dinuguan Game">
+            <a href="https://ipaghigantinyokami.github.io/eater2/" style="color: var(--text); text-decoration: none;">
+                <img src="./images/Mr2K.png" alt="Mr. 2K1" style="width: 5em; height: 5em; vertical-align: middle;">
+            </a>
+        </button>
+
+        <details class="form-card">
+            <summary><h2>COMMENTS</h2></summary>
+            <form>
+                <section class="form-group">
+                    <label for="name">Name: </label>
+                    <input type="text" id="name" name="name">
+                </section>
+                
+                <section class="form-group">
+                    <label for="email">Email: </label>
+                    <input type="email" id="email" name="email">
+                </section>
+                
+                <section class="form-group">
+                    <label for="msg">Message: </label>
+                    <textarea id="msg" name="msg" rows="3" cols="30"></textarea>
+                </section>
+                
+                
+
+                <br><br>
+                <button type="submit" class="btn-submit">Submit (does nothing)</button>
+            </form>
+            <section class="form-note">This form is just a demo; no data is sent anywhere</section>
+        </details>
+
+        <footer>
+            <p class="meta-info">
+                <span>&copy; 2026 Calixto S. Oribiana III. All rights reserved.</span>
+                <time datetime='2025-05-17'>May 17, 2026</time>
+            </p><br>
+
+            <!--mailto links-->
+            <p id="contact">
+                <strong>Reach me:</strong><br>
+                <a href="mailto:calixtooribianaiii@gmail.com">
+                    calixtooribianaiii@gmail.com
+                </a> (Personal)
+                <br>
+                <a href="mailto:larsetdalubwika@gmail.com">
+                    larsetdalubwika@gmail.com
+                </a> (Artistic and Academic Persona)
+            </p>
+        </footer>
+    </body>
+</html>
+
